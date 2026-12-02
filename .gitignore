@@ -1,0 +1,16 @@
+.DS_Store
+.env*
+*.bin
+*.elf
+*.log
+*.pem
+*sdk-token*.txt
+*sdk-token*.json
+sdkconfig
+sdkconfig.old
+hardware/
+backups/
+build*/
+muse-gadget-sdk/
+esp-idf*/
+originales/
