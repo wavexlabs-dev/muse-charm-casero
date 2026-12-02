@@ -1,6 +1,7 @@
 .DS_Store
 .env*
 *.bin
+!/firmware/waveshare-s3-18-v2/firmware-lectura.bin
 *.elf
 *.log
 *.pem

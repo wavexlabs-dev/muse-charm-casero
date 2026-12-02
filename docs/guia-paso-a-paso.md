@@ -101,4 +101,8 @@ En nuestra prueba, la app advirtió que el dispositivo de la comunidad tendría 
 
 En esta Waveshare, mantén presionado **BOOT** mientras hablas y suéltalo para enviar el mensaje con la configuración normal de pulsar para hablar. **PWR** es el botón de encendido. Para el video, usa una frase corta y abre la conversación de Muse para mostrar que llegó. [Controles de esta placa](https://github.com/facebookincubator/muse-gadget-sdk/blob/5de5b3715b68d3d564e707cf33830e3fb42e6020/esp32/components/muse/boards/board_waveshare_s3_18.c#L17-L25) · [Guía de voz del SDK](https://github.com/facebookincubator/muse-gadget-sdk/blob/5de5b3715b68d3d564e707cf33830e3fb42e6020/esp32/devices/guides/muse.md)
 
-En la prueba, Pablo confirmó que pudo enviar el mensaje. La consulta posterior por USB reportó Wi-Fi conectado, vinculación activa y estado `Online`. El altavoz estaba habilitado. La reproducción por el altavoz, la autonomía y el uso fuera de la red habitual quedan para otra prueba. [Evidencia del estado](capturas.md#09--estado-por-usb)
+En la prueba, Pablo confirmó que pudo enviar el mensaje. La consulta posterior por USB reportó Wi-Fi conectado, vinculación activa y estado `Online`. [Evidencia del estado](capturas.md#09--estado-por-usb)
+
+## 8. Personalizar a Cody y activar la lectura
+
+Instalamos a Cody con lentes negros en pixel art y agregamos **Leer respuestas** al menú principal de **Settings**, debajo de **Sound**. Probamos una frase por el altavoz y vimos la misma respuesta en pantalla al apagar el interruptor. En la placa de la sesión dejamos la lectura encendida y el volumen al 30%. [Avatar de Cody](personalizar-a-cody.md#el-avatar-que-instalamos) · [Firmware y pasos de la actualización](leer-respuestas.md)

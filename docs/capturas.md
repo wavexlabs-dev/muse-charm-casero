@@ -1,6 +1,6 @@
 # Capturas del montaje
 
-Hay cinco imágenes de la sesión y cuatro láminas hechas a partir de los registros. Las capturas ocultan el token, el nombre de la red y el identificador del gadget. Puedes descargar los archivos de [la carpeta de capturas](../assets/capturas/) para editarlos en el video.
+La galería reúne imágenes de la sesión, láminas hechas a partir de los registros y una vista previa del avatar. Las capturas ocultan el token, el nombre de la red y el identificador del gadget. Puedes descargar los archivos de [la carpeta de capturas](../assets/capturas/) para editarlos en el video.
 
 ## 01 · Modelo de la placa
 
@@ -56,7 +56,14 @@ Hay cinco imágenes de la sesión y cuatro láminas hechas a partir de los regis
 
 ![Estado del gadget consultado por USB después de la vinculación](../assets/capturas/09-estado-por-usb.png)
 
+## 10 · Cody personalizado
+
+**Vista previa del SDK.** Reposo, escucha, pensamiento y respuesta del avatar de peluche crema con lentes negros instalado en la Waveshare.
+
+![Cuatro estados de Cody con lentes negros](../assets/capturas/10-cody-estados.png)
+
 ## Tomas por grabar
 
 - Con la placa ya encendida, mantener **BOOT**, decir una frase corta y soltarlo. Luego mostrar el mensaje que llega a la conversación de Muse. El envío ya se probó. Esa prueba queda por grabar.
+- Desde Cody, deslizar a **Settings** y mostrar **Leer respuestas** debajo de **Sound**. Grabar la prueba con el altavoz encendido y repetir con el interruptor apagado para mostrar el texto. [Pasos y resultado de la prueba](leer-respuestas.md)
 - Si vas a demostrar el envío del token, graba el botón **Send token to gadget** y el selector del puerto con el valor fuera del encuadre. Tenemos la captura de la página, antes de desplegar esa sección.
