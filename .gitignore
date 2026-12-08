@@ -2,6 +2,8 @@
 .env*
 *.bin
 !/firmware/waveshare-s3-18-v2/firmware-lectura.bin
+!/firmware/waveshare-s3-18-v2/firmware-cody-apps.bin
+.venv-cody/
 *.elf
 *.log
 *.pem

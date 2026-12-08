@@ -1,5 +1,7 @@
 # Leer las respuestas de Muse en la Waveshare
 
+Esta página corresponde al firmware `firmware-lectura.bin`. Para el temporizador y la imagen sincronizada del celular, usa la [variante con apps y My Muse](firmware-con-apps.md).
+
 ## Usar el interruptor
 
 1. Desde la pantalla de Cody, desliza a la izquierda para abrir **Settings**.

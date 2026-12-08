@@ -62,7 +62,11 @@ La galería reúne imágenes de la sesión, láminas hechas a partir de los regi
 
 ![Cuatro estados de Cody con lentes negros](../assets/capturas/10-cody-estados.png)
 
-## Tomas por grabar
+## Enfoque con Cody
+
+La [captura del temporizador en la vista previa](../apps/enfoque-con-cody/cody-en-enfoque.png) muestra a Cody durante un bloque. La toma física del temporizador en 25:00 está identificada en la [escena 10 del episodio](episodio-5.md). También puedes [probar la misma miniapp](../apps/enfoque-con-cody/README.md) en tu navegador.
+
+## Tomas pendientes en el plan inicial
 
 - Con la placa ya encendida, mantener **BOOT**, decir una frase corta y soltarlo. Luego mostrar el mensaje que llega a la conversación de Muse. El envío ya se probó. Esa prueba queda por grabar.
 - Desde Cody, deslizar a **Settings** y mostrar **Leer respuestas** debajo de **Sound**. Grabar la prueba con el altavoz encendido y repetir con el interruptor apagado para mostrar el texto. [Pasos y resultado de la prueba](leer-respuestas.md)

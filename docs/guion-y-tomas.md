@@ -1,4 +1,6 @@
-# Guion de grabación
+# Plan de grabación inicial
+
+Este fue el primer esquema del montaje. El [guion revisado del episodio 5](episodio-5.md) recoge las 13 tomas, la app y la restauración de la demo.
 
 **Título de trabajo**
 

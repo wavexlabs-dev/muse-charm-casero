@@ -2,6 +2,8 @@
 
 El montaje se hizo el 1 de diciembre de 2026 en un Mac con Apple Silicon y una Waveshare **ESP32-S3-Touch-AMOLED-1.8 V2**. La placa tiene pantalla táctil AMOLED de 368 × 448, 16 MB de flash, 8 MB de PSRAM y un códec ES8311 para el micrófono y el altavoz. El código del SDK usa el perfil `s3-18` para esta placa y contempla el panel CO5300 de la revisión V2. [Ficha de Waveshare](https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-1.8) · [Perfil en el SDK de Meta](https://github.com/facebookincubator/muse-gadget-sdk/blob/5de5b3715b68d3d564e707cf33830e3fb42e6020/esp32/components/muse/boards/board_waveshare_s3_18.c#L17-L25)
 
+Esta guía recoge la primera instalación. Para reproducir el episodio 5 con el temporizador, usa los pasos 1 y 2 de esta página, sigue la [compilación con apps y My Muse](firmware-con-apps.md) y vuelve aquí al paso 5 para el token y el celular. [Guion revisado del episodio](episodio-5.md)
+
 ## Qué me pidieron hacer
 
 1. **En el Mac**, conectar la placa con un cable USB-C de datos y compartir una foto de la etiqueta trasera. La foto permitió identificar la revisión V2.
@@ -93,7 +95,7 @@ Este flujo configura el token en la placa que acabamos de flashear. El paso de *
 
 ## 6. Vincular la placa con Muse
 
-En el celular, abre **Ajustes → Dispositivos**, activa **Modo de desarrollador** y usa **Agregar dispositivo**. Selecciona el gadget y sigue los pasos de conexión a Wi-Fi que te muestre la app. El ESP32-S3 usa Wi-Fi de 2.4 GHz. [Instrucciones de vinculación del SDK](https://github.com/facebookincubator/muse-gadget-sdk/blob/5de5b3715b68d3d564e707cf33830e3fb42e6020/esp32/README.md#4-set-it-up-with-muse) · [Ficha de la placa](https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-1.8)
+En el celular, abre **Ajustes → Dispositivos** y activa los dispositivos de la comunidad. En la grabación del episodio el ajuste decía **Permitir dispositivos de la comunidad** y usamos el botón **+**. En la primera prueba aparecía como **Modo de desarrollador**. Selecciona el gadget y sigue los pasos de conexión a Wi-Fi que te muestre la app. El ESP32-S3 usa Wi-Fi de 2.4 GHz. [Instrucciones de vinculación del SDK](https://github.com/facebookincubator/muse-gadget-sdk/blob/5de5b3715b68d3d564e707cf33830e3fb42e6020/esp32/README.md#4-set-it-up-with-muse) · [Ficha de la placa](https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-1.8)
 
 En nuestra prueba, la app advirtió que el dispositivo de la comunidad tendría acceso amplio a Cody, incluido leer y enviar mensajes, modificar archivos, aprobar acciones y usar el navegador. El aviso pedía continuar solo si confiábamos en el dispositivo y su firmware. Después de confirmarlo, la pantalla del gadget mostraba **Última vez: Ahora**, la red y la versión del firmware. [Capturas de la app](capturas.md#07--aviso-de-emparejamiento)
 
